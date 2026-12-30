@@ -4,7 +4,7 @@ A collection of my programing projects and coding practice.<br><br>Hi 👋 I'm P
 
 
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/parsaKhan_7) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/parsa-naseer-6a1a34449)[![email](https://img.shields.io/badge/email-%23E4405F.svg?logo=email&logoColor=white)](parsanaseer7@gmail.com) [![YouTube](https://shields.io)](https://www.youtube.com)]
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/parsaKhan_7) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/parsa-naseer-6a1a34449)[![email](https://img.shields.io/badge/email-%23E4405F.svg?logo=email&logoColor=white)](parsanaseer7@gmail.com)
 
 
 # 💻 Tech Stack:

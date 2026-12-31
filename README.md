@@ -1,6 +1,8 @@
 
 # 💫 About Me:
-A collection of my programing projects and coding practice.<br><br>Hi 👋 I'm Parsa 💻 Python & C++ Learner<br><br>🌱 Currently Learning:<br><br>•C++ and Python<br>•Git & GitHub<br>•Data Structures<br>🚀 Projects:<br><br>•Programming Fundamentals<br>•ICT Assignments<br>•Python Projects<br>📍Azad Kashmir, Muzaffarabad
+A collection of my programing projects and coding practice.<br><br>Hi 👋 I'm Parsa 💻 Python & C++ Learner<br><br>
+🌱 Currently Learning:<br><br>•C++ and Python<br>•Git & GitHub<br>•Data Structures<br>
+🚀 Projects:<br><br>•Programming Fundamentals<br>•ICT Assignments<br>•Python Projects<br>📍Azad Kashmir, Muzaffarabad
 
 
 ## 🌐 Socials:
